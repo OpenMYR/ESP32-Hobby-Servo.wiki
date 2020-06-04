@@ -6,7 +6,7 @@
 
 ## POWER SPECIFICATION  
 - 5 to 6 Volt Operating Voltage
-- 2 Amp servo power rail capacity  
+- 2 Amp servo power rail capacity (Whole board)  
 
 ## DESCRIPTION  
 Take control of your Robotics, and smart home
